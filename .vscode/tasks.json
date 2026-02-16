@@ -1,0 +1,20 @@
+{
+    "label": "compile and run",
+    "type": "shell",
+    "command": "g++ -std=c++17 -o demo /Users/gauravsinghbisht/Desktop/demo/c++/demo.cpp && ./demo < /Users/gauravsinghbisht/Desktop/demo/c++/input.txt > /Users/gauravsinghbisht/Desktop/demo/c++/output.txt",
+    "group": {
+        "kind": "build",
+        "isDefault": true
+    },
+    "problemMatcher": [],
+    "detail": "Compile demo.cpp and run it with input/output redirection",
+    "options": {
+        "shell": {
+            "executable": "/bin/zsh",
+            "args": [
+                "-l",
+                "-c"
+            ]
+        }
+    }
+}
